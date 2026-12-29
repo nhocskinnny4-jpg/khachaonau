@@ -1,0 +1,23 @@
+HƯỚNG DẪN CÀI TỰ ĐỘNG ĐẨY VIDEO TIKTOK @khachaonau MỖI KHI MỞ MÁY WINDOWS (1 PHÚT)
+====================================================================================
+
+BƯỚC 1: Giải nén thư mục KhachAoNau_PC_AutoPush vào ổ đĩa cố định (ví dụ: D:\KhachAoNau_PC_AutoPush).
+        Tải các video .mp4 từ Google Drive (Clips_9x16_Ngay01_Tap01, Ngay02, Ngay03) bỏ vào thư mục con:
+        D:\KhachAoNau_PC_AutoPush\videos\
+
+BƯỚC 2: Bấm đúp file DANG_NHAP_1_LAN.bat
+        - Nhấn Enter dùng Client Key mặc định (sbaw3xtjs6yltf0doa)
+        - Dán Client Secret (Bí mật khách hàng Sandbox)
+        - Bấm Ủy quyền trên trình duyệt rồi dán link trả về (?code=...)
+        -> Lưu token cục bộ trên máy bạn, tự động gia hạn suốt 180 ngày!
+
+BƯỚC 3: Bấm đúp file CAI_DAT_TU_DONG.bat
+        -> XONG! Từ giờ:
+           * Mỗi khi bạn MỞ MÁY WINDOWS (sau 30 giây), máy tự đẩy video tiếp theo lên TikTok @khachaonau.
+           * Nếu máy đang mở, tự động đẩy đúng 4 khung giờ vàng: 11:30, 18:00, 20:30, 22:30 (tối đa 4 video/ngày).
+           * Caption của video vừa đẩy tự lưu sẵn trong file CAPTION_VUA_DAY.txt.
+           * Muốn đẩy thủ công bất kỳ lúc nào: bấm đúp CHAY_NGAY.bat.
+           * Muốn tắt tự động: bấm đúp GO_BO_TU_DONG.bat.
+
+MẸO KHI TIKTOK DUYỆT XONG BẢN PRODUCTION:
+        Mở file tiktok_config.json, đổi "mode": "inbox" thành "mode": "direct" (và cập nhật Client Key/Secret bản Production bằng DANG_NHAP_1_LAN.bat) -> máy sẽ tự đăng CÔNG KHAI 100% không cần mở Hộp thư!
